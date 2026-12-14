@@ -2,8 +2,11 @@ const http = require("http");
 const mongodb = require("mongodb");
 
 let db;
-const connectionString =
-  " mongodb+srv://oadambek_db_user:adam7295.env@adam.1g7o0vt.mongodb.net/ ";
+const connectionString = process.env.MONGODB_URI;
+
+if (!connectionString) {
+  throw new Error("MONGODB_URI environment variable is required");
+}
 
 mongodb.connect(
   connectionString,
