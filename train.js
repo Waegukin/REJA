@@ -1,68 +1,79 @@
+///  E Task
+
+function aylantir(ADAM) {
+  const harf = ADAM.split("");
+  const teskari = harf.reverse();
+  const jamla = teskari.join("");
+  console.log(jamla);
+}
+
+aylantir("ADAM");
+
 // D Task
 //======================================
-// Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin, hamda classning 3ta methodi bolsin, biri qoldiq, biri sotish va biri qabul. 
-// Har bir method ishga tushgan vaqt ham log qilinsin. 
+// Shunday class tuzing tuzing nomi Shop, va uni constructoriga 3 hil mahsulot pass bolsin, hamda classning 3ta methodi bolsin, biri qoldiq, biri sotish va biri qabul.
+// Har bir method ishga tushgan vaqt ham log qilinsin.
 // MASALAN: const shop = new Shop(4, 5, 2); shop.qoldiq() return hozir 20:40da 4ta non, 5ta lagmon va 2ta cola mavjud! shop.sotish('non', 3) & shop.qabul('cola', 4) & shop.qoldiq() return hozir 20:50da 1ta non, 5ta lagmon va 6ta cola mavjud!
 //========================================
 
-function getCurrentTime() {
-	const now = new Date()
-	const pad = (value) => String(value).padStart(2, '0')
+// function getCurrentTime() {
+// 	const now = new Date()
+// 	const pad = (value) => String(value).padStart(2, '0')
 
-	return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}`
-}
+// 	return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}`
+// }
 
-class shop {
-	constructor(non, gosht, sut) {
-		this.non = non
+// class shop {
+// 	constructor(non, gosht, sut) {
+// 		this.non = non
 
-		this.gosht = gosht
+// 		this.gosht = gosht
 
-		this.sut = sut
-	}
+// 		this.sut = sut
+// 	}
 
-	qoldiq() {
-		const vaqt = getCurrentTime()
+// 	qoldiq() {
+// 		const vaqt = getCurrentTime()
 
-		return `Hozir ${vaqt} da ${this.non} ta non, ${this.gosht} kg gosht va ${this.sut} l sut mavjud`
-	}
+// 		return `Hozir ${vaqt} da ${this.non} ta non, ${this.gosht} kg gosht va ${this.sut} l sut mavjud`
+// 	}
 
-	qabul(non, gosht, sut) {
-		const vaqt = getCurrentTime()
+// 	qabul(non, gosht, sut) {
+// 		const vaqt = getCurrentTime()
 
-		this.non += non
+// 		this.non += non
 
-		this.gosht += gosht
+// 		this.gosht += gosht
 
-		this.sut += sut
+// 		this.sut += sut
 
-		console.log(
-			`Mahsulotlar qabul qilindi, dokonda ${this.non} ta non, ${this.gosht} kg gosht ${this.sut} l sut bor, qabul vaqrti:${vaqt},`,
-		)
-	}
+// 		console.log(
+// 			`Mahsulotlar qabul qilindi, dokonda ${this.non} ta non, ${this.gosht} kg gosht ${this.sut} l sut bor, qabul vaqrti:${vaqt},`,
+// 		)
+// 	}
 
-	sotish(non, gosht, sut) {
-		const vaqt = getCurrentTime()
+// 	sotish(non, gosht, sut) {
+// 		const vaqt = getCurrentTime()
 
-		if ((this.non > non, this.gosht > gosht, this.sut > sut)) {
-			this.non -= non
+// 		if ((this.non > non, this.gosht > gosht, this.sut > sut)) {
+// 			this.non -= non
 
-			this.gosht -= gosht
+// 			this.gosht -= gosht
 
-			this.sut -= sut
+// 			this.sut -= sut
 
-			console.log(
-				`Dokondandan ${non} non , ${gosht} kg gosht , ${sut} l sut sotildi va qoldiq ${this.non}non ${this.gosht} kg gosht ${this.sut} l sut ,`,
-			)
-		} else {
-			console.log(`sizning balansingiz yetarli emas: ${this.non} ta `)
-		}
-	}
-}
+// 			console.log(
+// 				`Dokondandan ${non} non , ${gosht} kg gosht , ${sut} l sut sotildi va qoldiq ${this.non}non ${this.gosht} kg gosht ${this.sut} l sut ,`,
+// 			)
+// 		} else {
+// 			console.log(`sizning balansingiz yetarli emas: ${this.non} ta `)
+// 		}
+// 	}
+// }
 
-const shop1 = new shop(4, 3, 5)
+// const shop1 = new shop(4, 3, 5)
 
-shop1.sotish(2, 2, 2)
+// shop1.sotish(2, 2, 2)
 
 //============================  bu mustaqil yozilgan  ish   togrilangan varyant pastda ===================================================================================
 //===============================================================================================================
@@ -154,7 +165,6 @@ shop1.sotish(2, 2, 2)
 
 // console.log(checkContent ('mashaqqqat', 'qatqashma'))
 
-
 // +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 // //.    B Task
@@ -177,7 +187,7 @@ shop1.sotish(2, 2, 2)
   return word.split("").filter((harf) => harf === letter).length;
 }
 
-console.log(countLetter("e", "engineer")); */  // 3
+console.log(countLetter("e", "engineer")); */ // 3
 
 // +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
@@ -213,10 +223,6 @@ console.log("javob:",data);
 });
 console.log("passed here 1"); */
 
-
-
-
-
 // Asynchronus functionlar
 
 /* console.log("Jack Ma maslahatlari");
@@ -247,7 +253,7 @@ async function maslahatBering(a)  {
 
 // call via then/catch
 // console.log("passed here 0");
-// maslahatBering(65) 
+// maslahatBering(65)
 //   .then((data) => {
 // console.log("javob:",data);
 // })
