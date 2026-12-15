@@ -1,13 +1,26 @@
-///  E Task
+//  F Task
+function findDoublers(word) {
+  for (let i = 0; i < word.length - 1; i++) {
+    if (word[i] === word[i + 1] || word.slice(i + 1).includes(word[i])) {
+      return true;
+    }
+  }
 
-function aylantir(ADAM) {
-  const harf = ADAM.split("");
-  const teskari = harf.reverse();
-  const jamla = teskari.join("");
-  console.log(jamla);
+  return false;
 }
 
-aylantir("ADAM");
+console.log(findDoublers("helo")); // true
+
+// ///  E Task
+
+// function aylantir(ADAM) {
+//   const harf = ADAM.split("");
+//   const teskari = harf.reverse();
+//   const jamla = teskari.join("");
+//   console.log(jamla);
+// }
+
+// aylantir("ADAM");
 
 // D Task
 //======================================
