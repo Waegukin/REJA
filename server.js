@@ -2,11 +2,8 @@ const http = require("http");
 const mongodb = require("mongodb");
 
 let db;
-const connectionString = process.env.MONGODB_URI;
-
-if (!connectionString) {
-  throw new Error("MONGODB_URI environment variable is required");
-}
+const connectionString =
+  "mongodb://oadambek_db_user:wJO0Rsf2cKNko1LG@ac-pgnqmhi-shard-00-00.1g7o0vt.mongodb.net:27017,ac-pgnqmhi-shard-00-01.1g7o0vt.mongodb.net:27017,ac-pgnqmhi-shard-00-02.1g7o0vt.mongodb.net:27017/?ssl=true&replicaSet=atlas-z62732-shard-0&authSource=admin";
 
 mongodb.connect(
   connectionString,
