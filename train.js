@@ -1,15 +1,24 @@
-//  F Task
-function findDoublers(word) {
-  for (let i = 0; i < word.length - 1; i++) {
-    if (word[i] === word[i + 1] || word.slice(i + 1).includes(word[i])) {
-      return true;
-    }
-  }
+//  K Task
 
-  return false;
+function countVowels(text) {
+  const matches = text.match(/[aeiou]/gi);
+  return matches ? matches.length : 0;
 }
 
-console.log(findDoublers("helo")); // true
+console.log(countVowels("string")); // 1
+
+//  F Task
+// function findDoublers(word) {
+//   for (let i = 0; i < word.length - 1; i++) {
+//     if (word[i] === word[i + 1] || word.slice(i + 1).includes(word[i])) {
+//       return true;
+//     }
+//   }
+
+//   return false;
+// }
+
+// console.log(findDoublers("helo")); // true
 
 // ///  E Task
 
