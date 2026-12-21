@@ -1,11 +1,22 @@
-//  K Task
+// L Task
 
-function countVowels(text) {
-  const matches = text.match(/[aeiou]/gi);
-  return matches ? matches.length : 0;
+function reverseSentence(text) {
+  return text
+    .split(" ")
+    .map((word) => word.split("").reverse().join(""))
+    .join(" ");
 }
 
-console.log(countVowels("string")); // 1
+console.log(reverseSentence("omon boling oyga uching")); // "nomo gnilob agyo gnihcu"
+
+// //  K Task
+
+// function countVowels(text) {
+//   const matches = text.match(/[aeiou]/gi);
+//   return matches ? matches.length : 0;
+// }
+
+// console.log(countVowels("string")); // 1
 
 //  F Task
 // function findDoublers(word) {
