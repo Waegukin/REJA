@@ -1,13 +1,22 @@
-// L Task
-
-function reverseSentence(text) {
-  return text
-    .split(" ")
-    .map((word) => word.split("").reverse().join(""))
-    .join(" ");
+function getSquareNumbers(numbers) {
+  return numbers.map((num) => ({
+    number: num,
+    square: num * num,
+  }));
 }
 
-console.log(reverseSentence("omon boling oyga uching")); // "nomo gnilob agyo gnihcu"
+console.log(getSquareNumbers([1, 4, 7, 9]));
+
+// // L Task
+
+// function reverseSentence(text) {
+//   return text
+//     .split(" ")
+//     .map((word) => word.split("").reverse().join(""))
+//     .join(" ");
+// }
+
+// console.log(reverseSentence("omon boling oyga uching")); // "nomo gnilob agyo gnihcu"
 
 // //  K Task
 
